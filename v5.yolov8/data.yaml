@@ -1,0 +1,21 @@
+names:
+- Exhaust_fan
+- electric_meter
+- fan
+- junction_box
+- light
+- light_fixture
+- smoke_dectector
+- socket_outlet
+- switch
+- thermostate
+nc: 10
+roboflow:
+  license: CC BY 4.0
+  project: my-first-project-s87kh
+  url: https://universe.roboflow.com/electricalequipments/my-first-project-s87kh/dataset/4
+  version: 4
+  workspace: electricalequipments
+test: ../test/images
+train: c:\Users\hp\Downloads\v5.yolov8\train\images
+val: c:\Users\hp\Downloads\v5.yolov8\train\images
